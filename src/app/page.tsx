@@ -16,7 +16,7 @@ export default function HomePage() {
         <div className="container">
           <h1 className="hero-logo">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/brand/tcraze-logo.svg" alt="T-CRAZE — Travel Cycle Running Adventure Zone" width={690} height={160} />
+            <img src="/brand/tcraze-logo.webp" alt="T-CRAZE — Travel Cycle Running Adventure Zone" width={520} height={347} />
           </h1>
           <p className="tagline">{site.tagline}</p>
           <p className="lead">

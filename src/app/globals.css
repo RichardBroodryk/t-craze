@@ -440,5 +440,5 @@ a.card:hover { transform: translateY(-2px); border-color: var(--gold); }
 .status-chip { display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 999px; background: #fff1e8; color: #b5400b; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; vertical-align: 1px; }
 .cal-month { margin-bottom: 28px; }
 .cal-list li strong a { text-decoration: none; }
-.hero-logo img { width: min(600px, 100%); height: auto; box-shadow: none; border-radius: 0; }
+.hero-logo img { width: min(520px, 100%); height: auto; }
 .mainnav-link { white-space: nowrap; }

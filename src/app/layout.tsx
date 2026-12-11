@@ -44,7 +44,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="container">
             <Link href="/" className="brand" aria-label="T-CRAZE home">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/brand/tcraze-mark.svg" alt="" width={38} height={38} className="brand-logo" />
+              <img src="/brand/tcraze-mark.webp" alt="" width={76} height={38} className="brand-logo" />
               <span className="brand-mark">T-CRAZE</span>
               <span className="brand-sub">{site.longName}</span>
             </Link>
