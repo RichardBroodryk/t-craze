@@ -6,6 +6,10 @@ import Flag from "@/components/Flag";
 export default function RaceCard({ r }: { r: Race }) {
   return (
     <Link href={`/races/${r.slug}/`} className="card race-card">
+      {r.photo && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img className="race-card-img" src={r.photo.src} alt={r.photo.alt} width={400} height={225} loading="lazy" />
+      )}
       <div className="meta">
         <Flag cc={r.cc} size={14} /> {r.city} · {sportLabel[r.sport]}{r.major ? " · Major" : ""}
       </div>

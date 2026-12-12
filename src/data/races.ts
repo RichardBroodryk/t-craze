@@ -2,10 +2,11 @@ import type { Race, RegionKey, Sport } from "./types";
 import { majors } from "./racesMajors";
 import { marathons } from "./racesMarathons";
 import { rides, triSwim, ultras } from "./racesMore";
+import { heroPhotos } from "./photos";
 
 export type { Race, RegionKey, Sport } from "./types";
 
-export const races: Race[] = [...majors, ...marathons, ...ultras, ...rides, ...triSwim];
+export const races: Race[] = [...majors, ...marathons, ...ultras, ...rides, ...triSwim].map((r) => ({ ...r, photo: r.photo ?? heroPhotos[r.slug] }));
 
 export const getRace = (slug: string) => races.find((r) => r.slug === slug);
 

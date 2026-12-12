@@ -442,3 +442,5 @@ a.card:hover { transform: translateY(-2px); border-color: var(--gold); }
 .cal-list li strong a { text-decoration: none; }
 .hero-logo img { width: min(520px, 100%); height: auto; }
 .mainnav-link { white-space: nowrap; }
+.race-card { overflow: hidden; }
+.race-card-img { width: calc(100% + 44px); max-width: none; margin: -22px -22px 14px; aspect-ratio: 16 / 9; object-fit: cover; }
